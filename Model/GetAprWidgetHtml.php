@@ -18,7 +18,7 @@ class GetAprWidgetHtml
 {
     const STAGE_WIDGET_JS_URL = 'https://payment-widget.stage.avarda.com/cdn/payment-widget.js';
     const PROD_WIDGET_JS_URL = 'https://payment-widget.avarda.com/cdn/payment-widget.js';
-    const STAGE_WIDGET_INIT_URL = 'https://stage.checkout-api.avarda.com/api/paymentwidget/partner/init';
+    const STAGE_WIDGET_INIT_URL = 'https://checkout-api.stage.avarda.com/api/paymentwidget/partner/init';
     const PROD_WIDGET_INIT_URL = 'https://checkout-api.avarda.com/api/paymentwidget/partner/init';
 
     protected ScopeConfigInterface $config;

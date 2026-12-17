@@ -12,7 +12,7 @@
         <policy id="connect-src">
             <values>
                 <value id="avarda-payments-checkout-api" type="host">checkout-api.avarda.com</value>
-                <value id="avarda-payments-checkout-api-stage" type="host">stage.checkout-api.avarda.com</value>
+                <value id="avarda-payments-checkout-api-stage" type="host">checkout-api.stage.avarda.com</value>
                 <value id="avarda-payments-apr-widget-1" type="host">payment-widget.avarda.com</value>
                 <value id="avarda-payments-apr-widget-2" type="host">*.payment-widget.avarda.com</value>
                 <value id="avarda-payments-apr-widget-stage-1" type="host">payment-widget.stage.avarda.com</value>
